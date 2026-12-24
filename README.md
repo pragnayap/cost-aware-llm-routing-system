@@ -35,6 +35,16 @@ python -m pytest
 
 Deactivate the environment with `deactivate`.
 
+## Evaluation dataset
+
+`data/eval_dataset.json` is a fixed set of 45 questions (15 easy, 15 medium, 15 hard).
+It is never regenerated; `tests/test_eval_dataset.py` pins its SHA-256 hash.
+Load it with `evaluation.dataset.load_dataset()`.
+
+Fields: `question_id`, `question`, `difficulty`, `expected_answer`,
+`required_information` (key facts a good answer must contain),
+`acceptable_quality_level` (`high` for easy, `medium` for medium, `acceptable` for hard).
+
 ## Status
 
 Initial structure only. Routing, API, and evaluation are not implemented yet.

@@ -1,0 +1,491 @@
+[
+  {
+    "question_id": "Q01",
+    "question": "What is the capital of France?",
+    "difficulty": "easy",
+    "expected_answer": "Paris",
+    "required_information": [
+      "Paris"
+    ],
+    "acceptable_quality_level": "high"
+  },
+  {
+    "question_id": "Q02",
+    "question": "What is the chemical symbol for gold?",
+    "difficulty": "easy",
+    "expected_answer": "Au",
+    "required_information": [
+      "Au"
+    ],
+    "acceptable_quality_level": "high"
+  },
+  {
+    "question_id": "Q03",
+    "question": "How many days are there in a leap year?",
+    "difficulty": "easy",
+    "expected_answer": "366",
+    "required_information": [
+      "366"
+    ],
+    "acceptable_quality_level": "high"
+  },
+  {
+    "question_id": "Q04",
+    "question": "Who wrote the play Romeo and Juliet?",
+    "difficulty": "easy",
+    "expected_answer": "William Shakespeare",
+    "required_information": [
+      "William Shakespeare"
+    ],
+    "acceptable_quality_level": "high"
+  },
+  {
+    "question_id": "Q05",
+    "question": "What is 12 multiplied by 8?",
+    "difficulty": "easy",
+    "expected_answer": "96",
+    "required_information": [
+      "96"
+    ],
+    "acceptable_quality_level": "high"
+  },
+  {
+    "question_id": "Q06",
+    "question": "What is the largest planet in our solar system?",
+    "difficulty": "easy",
+    "expected_answer": "Jupiter",
+    "required_information": [
+      "Jupiter"
+    ],
+    "acceptable_quality_level": "high"
+  },
+  {
+    "question_id": "Q07",
+    "question": "What does CPU stand for?",
+    "difficulty": "easy",
+    "expected_answer": "Central Processing Unit",
+    "required_information": [
+      "Central Processing Unit"
+    ],
+    "acceptable_quality_level": "high"
+  },
+  {
+    "question_id": "Q08",
+    "question": "At sea level, what is the boiling point of water in degrees Celsius?",
+    "difficulty": "easy",
+    "expected_answer": "100 degrees Celsius",
+    "required_information": [
+      "100"
+    ],
+    "acceptable_quality_level": "high"
+  },
+  {
+    "question_id": "Q09",
+    "question": "What is the past tense of the verb 'go'?",
+    "difficulty": "easy",
+    "expected_answer": "went",
+    "required_information": [
+      "went"
+    ],
+    "acceptable_quality_level": "high"
+  },
+  {
+    "question_id": "Q10",
+    "question": "How many continents are there on Earth?",
+    "difficulty": "easy",
+    "expected_answer": "7",
+    "required_information": [
+      "7"
+    ],
+    "acceptable_quality_level": "high"
+  },
+  {
+    "question_id": "Q11",
+    "question": "What does HTML stand for?",
+    "difficulty": "easy",
+    "expected_answer": "HyperText Markup Language",
+    "required_information": [
+      "HyperText Markup Language"
+    ],
+    "acceptable_quality_level": "high"
+  },
+  {
+    "question_id": "Q12",
+    "question": "What is the square root of 81?",
+    "difficulty": "easy",
+    "expected_answer": "9",
+    "required_information": [
+      "9"
+    ],
+    "acceptable_quality_level": "high"
+  },
+  {
+    "question_id": "Q13",
+    "question": "Which gas do plants absorb from the air for photosynthesis?",
+    "difficulty": "easy",
+    "expected_answer": "Carbon dioxide",
+    "required_information": [
+      "carbon dioxide"
+    ],
+    "acceptable_quality_level": "high"
+  },
+  {
+    "question_id": "Q14",
+    "question": "What is the capital of Japan?",
+    "difficulty": "easy",
+    "expected_answer": "Tokyo",
+    "required_information": [
+      "Tokyo"
+    ],
+    "acceptable_quality_level": "high"
+  },
+  {
+    "question_id": "Q15",
+    "question": "Which SQL keyword is used to retrieve rows from a table?",
+    "difficulty": "easy",
+    "expected_answer": "SELECT",
+    "required_information": [
+      "SELECT"
+    ],
+    "acceptable_quality_level": "high"
+  },
+  {
+    "question_id": "Q16",
+    "question": "What is the difference between a list and a tuple in Python?",
+    "difficulty": "medium",
+    "expected_answer": "Lists are mutable and tuples are immutable; tuples can be used as dictionary keys if their items are hashable.",
+    "required_information": [
+      "list is mutable",
+      "tuple is immutable"
+    ],
+    "acceptable_quality_level": "medium"
+  },
+  {
+    "question_id": "Q17",
+    "question": "In one or two sentences, what is an API?",
+    "difficulty": "medium",
+    "expected_answer": "An Application Programming Interface is a defined way for software components to communicate, exposing operations without exposing internals.",
+    "required_information": [
+      "interface for software to communicate",
+      "application programming interface"
+    ],
+    "acceptable_quality_level": "medium"
+  },
+  {
+    "question_id": "Q18",
+    "question": "A train travels 180 km in 2.5 hours. What is its average speed?",
+    "difficulty": "medium",
+    "expected_answer": "72 km/h (180 / 2.5)",
+    "required_information": [
+      "72",
+      "km/h"
+    ],
+    "acceptable_quality_level": "medium"
+  },
+  {
+    "question_id": "Q19",
+    "question": "What is the difference between precision and recall?",
+    "difficulty": "medium",
+    "expected_answer": "Precision is the fraction of predicted positives that are correct (TP/(TP+FP)); recall is the fraction of actual positives that are found (TP/(TP+FN)).",
+    "required_information": [
+      "precision uses false positives",
+      "recall uses false negatives"
+    ],
+    "acceptable_quality_level": "medium"
+  },
+  {
+    "question_id": "Q20",
+    "question": "Why does the daytime sky appear blue?",
+    "difficulty": "medium",
+    "expected_answer": "Rayleigh scattering: shorter blue wavelengths of sunlight are scattered by air molecules much more than longer red wavelengths.",
+    "required_information": [
+      "Rayleigh scattering",
+      "blue light scattered more"
+    ],
+    "acceptable_quality_level": "medium"
+  },
+  {
+    "question_id": "Q21",
+    "question": "What is a primary key in a relational database?",
+    "difficulty": "medium",
+    "expected_answer": "A column (or set of columns) that uniquely identifies each row in a table and cannot be NULL.",
+    "required_information": [
+      "uniquely identifies each row",
+      "not null"
+    ],
+    "acceptable_quality_level": "medium"
+  },
+  {
+    "question_id": "Q22",
+    "question": "What is the difference between HTTP GET and POST requests?",
+    "difficulty": "medium",
+    "expected_answer": "GET retrieves data and should be safe and idempotent with parameters in the URL; POST sends data in the body to create or change resources and is not idempotent.",
+    "required_information": [
+      "GET retrieves data",
+      "POST sends data in the body"
+    ],
+    "acceptable_quality_level": "medium"
+  },
+  {
+    "question_id": "Q23",
+    "question": "A shirt costs $40 and is discounted by 25%. What is the final price?",
+    "difficulty": "medium",
+    "expected_answer": "$30",
+    "required_information": [
+      "30"
+    ],
+    "acceptable_quality_level": "medium"
+  },
+  {
+    "question_id": "Q24",
+    "question": "What is overfitting in machine learning?",
+    "difficulty": "medium",
+    "expected_answer": "When a model fits noise in the training data so it performs well on training data but poorly on unseen data.",
+    "required_information": [
+      "good on training data",
+      "poor generalization to new data"
+    ],
+    "acceptable_quality_level": "medium"
+  },
+  {
+    "question_id": "Q25",
+    "question": "What causes the seasons on Earth?",
+    "difficulty": "medium",
+    "expected_answer": "The tilt of Earth's rotational axis (about 23.5 degrees) as it orbits the Sun, which changes how directly sunlight hits each hemisphere.",
+    "required_information": [
+      "axial tilt",
+      "not distance from the Sun"
+    ],
+    "acceptable_quality_level": "medium"
+  },
+  {
+    "question_id": "Q26",
+    "question": "What is a hash table and what is the average time complexity of a lookup?",
+    "difficulty": "medium",
+    "expected_answer": "A data structure mapping keys to values via a hash function into buckets; average lookup is O(1).",
+    "required_information": [
+      "hash function maps keys to buckets",
+      "O(1) average"
+    ],
+    "acceptable_quality_level": "medium"
+  },
+  {
+    "question_id": "Q27",
+    "question": "What is the main difference between TCP and UDP?",
+    "difficulty": "medium",
+    "expected_answer": "TCP is connection-oriented and reliable with ordering and retransmission; UDP is connectionless and faster but gives no delivery guarantee.",
+    "required_information": [
+      "TCP is reliable",
+      "UDP is connectionless without guarantees"
+    ],
+    "acceptable_quality_level": "medium"
+  },
+  {
+    "question_id": "Q28",
+    "question": "Convert 0.375 to a fraction in simplest form.",
+    "difficulty": "medium",
+    "expected_answer": "3/8",
+    "required_information": [
+      "3/8"
+    ],
+    "acceptable_quality_level": "medium"
+  },
+  {
+    "question_id": "Q29",
+    "question": "What is the purpose of a virtual environment in Python?",
+    "difficulty": "medium",
+    "expected_answer": "It isolates a project's dependencies and Python packages from other projects and the system installation.",
+    "required_information": [
+      "isolates dependencies",
+      "per-project packages"
+    ],
+    "acceptable_quality_level": "medium"
+  },
+  {
+    "question_id": "Q30",
+    "question": "Briefly explain what inflation is.",
+    "difficulty": "medium",
+    "expected_answer": "A sustained general rise in prices over time, which reduces the purchasing power of money.",
+    "required_information": [
+      "general rise in prices",
+      "reduced purchasing power"
+    ],
+    "acceptable_quality_level": "medium"
+  },
+  {
+    "question_id": "Q31",
+    "question": "If you invest $1000 at 5% annual interest compounded yearly, how much do you have after 3 years?",
+    "difficulty": "hard",
+    "expected_answer": "$1157.63 (1000 * 1.05^3)",
+    "required_information": [
+      "1157.63"
+    ],
+    "acceptable_quality_level": "acceptable"
+  },
+  {
+    "question_id": "Q32",
+    "question": "Explain the bias-variance tradeoff and how regularization affects it.",
+    "difficulty": "hard",
+    "expected_answer": "High-bias models underfit and high-variance models overfit; regularization penalizes complexity, reducing variance at the cost of slightly higher bias.",
+    "required_information": [
+      "bias means underfitting",
+      "variance means overfitting",
+      "regularization reduces variance",
+      "regularization increases bias"
+    ],
+    "acceptable_quality_level": "acceptable"
+  },
+  {
+    "question_id": "Q33",
+    "question": "What is the time complexity of binary search and why?",
+    "difficulty": "hard",
+    "expected_answer": "O(log n), because each comparison halves the remaining search space of a sorted array.",
+    "required_information": [
+      "O(log n)",
+      "halves the search space",
+      "requires sorted data"
+    ],
+    "acceptable_quality_level": "acceptable"
+  },
+  {
+    "question_id": "Q34",
+    "question": "Explain the CAP theorem.",
+    "difficulty": "hard",
+    "expected_answer": "A distributed data store cannot simultaneously guarantee Consistency, Availability and Partition tolerance; during a network partition it must trade off consistency against availability.",
+    "required_information": [
+      "consistency",
+      "availability",
+      "partition tolerance",
+      "can only guarantee two under a partition"
+    ],
+    "acceptable_quality_level": "acceptable"
+  },
+  {
+    "question_id": "Q35",
+    "question": "If you roll two fair six-sided dice, what is the probability that the sum is 7?",
+    "difficulty": "hard",
+    "expected_answer": "1/6 (6 favorable outcomes out of 36)",
+    "required_information": [
+      "1/6",
+      "6 of 36 outcomes"
+    ],
+    "acceptable_quality_level": "acceptable"
+  },
+  {
+    "question_id": "Q36",
+    "question": "Explain how gradient descent works and what role the learning rate plays.",
+    "difficulty": "hard",
+    "expected_answer": "It iteratively updates parameters in the direction of the negative gradient of the loss; the learning rate sets the step size, where too large diverges and too small converges slowly.",
+    "required_information": [
+      "step along negative gradient",
+      "learning rate is step size",
+      "too large diverges",
+      "too small is slow"
+    ],
+    "acceptable_quality_level": "acceptable"
+  },
+  {
+    "question_id": "Q37",
+    "question": "What is the difference between a process and a thread, and what is one trade-off of using threads?",
+    "difficulty": "hard",
+    "expected_answer": "A process has its own memory space; threads share the memory of their process. Threads are lighter and communicate easily but need synchronization to avoid race conditions.",
+    "required_information": [
+      "process has separate memory",
+      "threads share memory",
+      "synchronization or race conditions"
+    ],
+    "acceptable_quality_level": "acceptable"
+  },
+  {
+    "question_id": "Q38",
+    "question": "A bat and a ball together cost $1.10. The bat costs $1.00 more than the ball. How much does the ball cost?",
+    "difficulty": "hard",
+    "expected_answer": "$0.05",
+    "required_information": [
+      "0.05"
+    ],
+    "acceptable_quality_level": "acceptable"
+  },
+  {
+    "question_id": "Q39",
+    "question": "Explain the ACID properties of database transactions.",
+    "difficulty": "hard",
+    "expected_answer": "Atomicity (all or nothing), Consistency (valid state to valid state), Isolation (concurrent transactions do not interfere), Durability (committed data survives failures).",
+    "required_information": [
+      "atomicity",
+      "consistency",
+      "isolation",
+      "durability"
+    ],
+    "acceptable_quality_level": "acceptable"
+  },
+  {
+    "question_id": "Q40",
+    "question": "Why is k-fold cross-validation often preferred over a single train/test split?",
+    "difficulty": "hard",
+    "expected_answer": "It uses every sample for both training and validation across folds, giving a more stable, less split-dependent estimate of generalization performance.",
+    "required_information": [
+      "multiple train/validation splits",
+      "more reliable performance estimate"
+    ],
+    "acceptable_quality_level": "acceptable"
+  },
+  {
+    "question_id": "Q41",
+    "question": "What are the average and worst-case time complexities of quicksort, and when does the worst case occur?",
+    "difficulty": "hard",
+    "expected_answer": "Average O(n log n); worst case O(n^2), occurring when pivots are consistently the smallest or largest element, e.g. already sorted input with a naive pivot.",
+    "required_information": [
+      "average O(n log n)",
+      "worst O(n^2)",
+      "bad pivot choice"
+    ],
+    "acceptable_quality_level": "acceptable"
+  },
+  {
+    "question_id": "Q42",
+    "question": "Explain the trade-off between cost and quality when choosing a small versus a large language model for a task.",
+    "difficulty": "hard",
+    "expected_answer": "Large models usually answer harder tasks better but cost more and respond slower; small models are cheap and fast but may fail on complex tasks, so routing easy queries to small models saves cost with little quality loss.",
+    "required_information": [
+      "large model higher quality and cost",
+      "small model cheaper and faster",
+      "route by task difficulty"
+    ],
+    "acceptable_quality_level": "acceptable"
+  },
+  {
+    "question_id": "Q43",
+    "question": "What is the trade-off between database normalization and denormalization?",
+    "difficulty": "hard",
+    "expected_answer": "Normalization reduces redundancy and update anomalies but requires more joins; denormalization duplicates data to speed up reads at the cost of consistency and storage.",
+    "required_information": [
+      "normalization reduces redundancy",
+      "denormalization speeds reads",
+      "denormalization risks inconsistency"
+    ],
+    "acceptable_quality_level": "acceptable"
+  },
+  {
+    "question_id": "Q44",
+    "question": "In the Monty Hall problem, should you switch doors, and what is the probability of winning if you do?",
+    "difficulty": "hard",
+    "expected_answer": "Yes; switching wins with probability 2/3, while staying wins with 1/3.",
+    "required_information": [
+      "switch",
+      "2/3"
+    ],
+    "acceptable_quality_level": "acceptable"
+  },
+  {
+    "question_id": "Q45",
+    "question": "A classifier has TP=40, TN=45, FP=5, FN=10. What is its accuracy, and what is a confusion matrix?",
+    "difficulty": "hard",
+    "expected_answer": "Accuracy = (40+45)/100 = 0.85. A confusion matrix tabulates predicted versus actual classes (TP, TN, FP, FN).",
+    "required_information": [
+      "0.85",
+      "confusion matrix compares predicted and actual classes"
+    ],
+    "acceptable_quality_level": "acceptable"
+  }
+]
