@@ -45,6 +45,14 @@ Fields: `question_id`, `question`, `difficulty`, `expected_answer`,
 `required_information` (key facts a good answer must contain),
 `acceptable_quality_level` (`high` for easy, `medium` for medium, `acceptable` for hard).
 
+## Model interface (mock only)
+
+`models/` defines a provider-agnostic interface: `Provider.generate(prompt, model_name)`
+returns a `ModelResponse` (`answer`, `model_name`, `estimated_input_tokens`,
+`estimated_output_tokens`, `latency_ms`, `estimated_cost`). Models are `cheap_model`
+and `strong_model`. `MockProvider` is deterministic (same prompt + model = same result)
+and makes no network calls. Get one with `models.get_provider("mock")`.
+
 ## Status
 
 Initial structure only. Routing, API, and evaluation are not implemented yet.
