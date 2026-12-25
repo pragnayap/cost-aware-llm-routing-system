@@ -246,6 +246,36 @@ python -m evaluation.review_workflow compare
 - With only a handful of ratings these statistics are noisy. A low error means the scorer
   agrees with you on these answers, not that either is correct.
 
+## Routing benchmark
+
+```bash
+python -m evaluation.benchmark
+python -m evaluation.benchmark --fail-model strong_model --slow-requests 2,4 --slow-ms 1500
+```
+
+Runs all five methods on the 15 held-out questions with the deterministic simulated provider
+(never a real API) in a `baseline` scenario and an `injected` failure scenario, and writes
+`reports/routing_benchmark.md` and `reports/routing_benchmark.csv`. Options: `--fail-model`
+(repeatable), `--fail-requests 3,8`, `--slow-model`, `--slow-requests`, `--slow-ms`. Request
+numbers count each method's requests from 1.
+
+Reported per method: requests, successes, provider errors, error rate, average / p50 / p95 /
+maximum latency, total and per-request cost, average quality, share routed to each model, and
+simulated throughput. Failed requests are recorded as errors with zero cost and quality and are
+never retried or sent to another model (the routing policy has no fallback); a "failures
+recorded correctly" column checks that every injected failure appears as exactly one recorded
+error.
+
+Limitations:
+- Latency is simulated: a fixed formula (base time + time per output token), plus any injected
+  slowdown. It has no jitter, queueing, rate limits or network effects, so p50/p95 reflect
+  answer length and model choice only, and 15 requests make percentiles coarse.
+- Simulated throughput assumes requests run one after another. It is not a concurrency test.
+- The "Measured timing" section is real wall-clock time of the benchmark code and varies
+  between runs; it says nothing about provider speed. Only the deterministic sections are
+  compared in tests.
+- Real-provider latency and reliability must be measured separately, with the real provider.
+
 ## Status
 
 Initial structure only. Routing, API, and evaluation are not implemented yet.

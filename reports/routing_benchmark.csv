@@ -1,0 +1,11 @@
+scenario,routing_method,total_requests,successful_requests,provider_errors,error_rate,avg_latency_ms,p50_latency_ms,p95_latency_ms,max_latency_ms,total_cost,avg_cost_per_request,avg_quality,pct_cheap_model,pct_strong_model,simulated_throughput_rps,injected_failures,failures_recorded_correctly
+baseline,cheap_only,15,15,0,0.0,278.0,302.0,424.4,430.0,0.0004655,3.103e-05,0.743433,100.0,0.0,3.597,0,True
+baseline,strong_only,15,15,0,0.0,861.667,950.0,1357.5,1550.0,0.01042,0.00069467,0.95764,0.0,100.0,1.161,0,True
+baseline,rule_based,15,15,0,0.0,558.667,366.0,1357.5,1550.0,0.0056795,0.00037863,0.95764,60.0,40.0,1.79,0,True
+baseline,logistic_regression,15,15,0,0.0,433.333,334.0,1235.0,1550.0,0.00336,0.000224,0.872187,80.0,20.0,2.308,0,True
+baseline,neural_network,15,15,0,0.0,433.333,334.0,1235.0,1550.0,0.00336,0.000224,0.872187,80.0,20.0,2.308,0,True
+injected,cheap_only,15,13,2,0.133333,2269.385,2238.0,2425.2,2430.0,0.0003815,2.543e-05,0.6876,100.0,0.0,0.441,2,True
+injected,strong_only,15,13,2,0.133333,863.462,950.0,1385.0,1550.0,0.00904,0.00060267,0.83514,0.0,100.0,1.158,2,True
+injected,rule_based,15,13,2,0.133333,1799.154,2190.0,2374.0,2422.0,0.005164,0.00034427,0.83514,60.0,40.0,0.556,2,True
+injected,logistic_regression,15,13,2,0.133333,1987.077,2198.0,2425.2,2430.0,0.003276,0.0002184,0.816353,80.0,20.0,0.503,2,True
+injected,neural_network,15,13,2,0.133333,1987.077,2198.0,2425.2,2430.0,0.003276,0.0002184,0.816353,80.0,20.0,0.503,2,True
