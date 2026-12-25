@@ -105,6 +105,30 @@ including evaluation questions; that leakage has been removed.
   model). With this little data, a difference may reflect the particular split rather
   than a real quality gap.
 
+## Answer quality scoring
+
+`evaluation/scoring.py` scores an answer with deterministic, explainable rules (no LLM
+judge). `score_row(row, answer)` returns separate `correctness`, `relevance` and
+`completeness` scores (each 0-1), an `overall` score, and `details` showing the matched
+and missing evidence.
+
+- **correctness:** weighted recall of the expected answer's tokens (numbers count double;
+  words copied from the question are ignored).
+- **relevance:** 0.7 x topic-token hits + 0.3 x question-term overlap. Wrong but on-topic
+  answers keep a little relevance; off-topic or empty answers get 0.
+- **completeness:** mean coverage of the `required_information` items.
+- **overall:** 0.5 x correctness + 0.2 x relevance + 0.3 x completeness. Minimum overall
+  per `acceptable_quality_level`: high 0.8, medium 0.6, acceptable 0.4.
+
+Limitations: matching is lexical, so correct paraphrases can lose credit and a wrong
+answer that happens to use the right words can gain it. Several `required_information`
+phrases are worded differently from `expected_answer`, so a perfect expected answer can
+score below 1 on completeness (lowest overall for any expected answer: 0.81).
+
+`reports/manual_review.csv` is a blank sheet of 9 selected questions. Paste an answer into
+`generated_answer`, fill the `human_*` scores (0-1), then use
+`evaluation.manual_review.compare_with_automated` to compare with the automatic scores.
+
 ## Status
 
 Initial structure only. Routing, API, and evaluation are not implemented yet.

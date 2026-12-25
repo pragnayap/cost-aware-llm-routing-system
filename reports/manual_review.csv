@@ -1,0 +1,10 @@
+question_id,difficulty,question,expected_answer,required_information,generated_answer,human_correctness,human_relevance,human_completeness,reviewer,notes
+Q01,easy,What is the capital of France?,Paris,Paris,,,,,,
+Q05,easy,What is 12 multiplied by 8?,96,96,,,,,,
+Q09,easy,What is the past tense of the verb 'go'?,went,went,,,,,,
+Q16,medium,What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable; tuples can be used as dictionary keys if their items are hashable.,list is mutable | tuple is immutable,,,,,,
+Q19,medium,What is the difference between precision and recall?,Precision is the fraction of predicted positives that are correct (TP/(TP+FP)); recall is the fraction of actual positives that are found (TP/(TP+FN)).,precision uses false positives | recall uses false negatives,,,,,,
+Q23,medium,A shirt costs $40 and is discounted by 25%. What is the final price?,$30,30,,,,,,
+Q31,hard,"If you invest $1000 at 5% annual interest compounded yearly, how much do you have after 3 years?",$1157.63 (1000 * 1.05^3),1157.63,,,,,,
+Q33,hard,What is the time complexity of binary search and why?,"O(log n), because each comparison halves the remaining search space of a sorted array.",O(log n) | halves the search space | requires sorted data,,,,,,
+Q38,hard,A bat and a ball together cost $1.10. The bat costs $1.00 more than the ball. How much does the ball cost?,$0.05,0.05,,,,,,
