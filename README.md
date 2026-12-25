@@ -276,6 +276,40 @@ Limitations:
   compared in tests.
 - Real-provider latency and reliability must be measured separately, with the real provider.
 
+## API
+
+```bash
+source .venv/bin/activate
+uvicorn api.main:app --reload        # http://127.0.0.1:8000, interactive docs at /docs
+```
+
+Mock mode is the default: answers come from the deterministic simulated provider and no
+network calls are made. Questions outside the evaluation dataset get a placeholder answer.
+The real provider is used only when `LLM_MODE=anthropic` and `LLM_API_KEY` are set in `.env`
+(see "Optional real provider"). There is no authentication, so keep the service local.
+
+| Endpoint | Purpose |
+|---|---|
+| `GET /health` | status, provider mode, `ready`, and a non-secret `detail` message |
+| `POST /route` | `{"question": "...", "routing_method": "rule_based"}` (method optional) returns the selected model, answer, estimated cost, latency and token counts |
+| `POST /score` | `{"question", "answer", "expected_answer"?, "required_information"?}` returns correctness, relevance, completeness, overall and the scoring details |
+
+```bash
+curl -s localhost:8000/route -H 'content-type: application/json' \
+  -d '{"question": "What is the capital of France?"}'
+```
+
+- Routing methods: `cheap_only`, `strong_only`, `rule_based`, `logistic_regression`,
+  `neural_network`. The default is `logistic_regression`, the router selected in the
+  (simulated) step 8 comparison; routers are trained on the 30-question training split at
+  startup.
+- `/score` needs an expected answer: pass `expected_answer` (`required_information` defaults to
+  that answer), or send a question from the fixed dataset and its stored fields are used.
+- Errors: empty or invalid input and unknown methods return 422 with a clear message; a provider
+  failure returns 502 (no fallback to another model); a configuration problem (for example a
+  missing API key) leaves the service running with `ready: false` and makes `/route` return 503.
+  `/health` never includes secrets.
+
 ## Status
 
 Initial structure only. Routing, API, and evaluation are not implemented yet.
