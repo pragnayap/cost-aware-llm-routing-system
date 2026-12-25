@@ -62,6 +62,49 @@ question type (`calculation`, `comparison`, `explanation`, `definition`, `factua
 `extract_vector(question)` to get a list in that order. Empty input raises `ValueError`,
 non-string input raises `TypeError`. No embeddings are used.
 
+## Router comparison
+
+`router/routers.py` has three routers (`rule_based`, `logistic_regression`,
+`neural_network`) that predict `cheap_model` or `strong_model` from question features.
+`evaluation/router_comparison.py` trains them on one fixed stratified split (seed 42,
+30 train / 15 eval, identical for all three routers) and reports accuracy, precision,
+recall (positive class = `strong_model`), confusion matrix, training time, parameter
+count, and routing counts. No winner is selected.
+
+```bash
+python -m evaluation.router_comparison
+```
+
+### Label assumption
+The dataset has no "which model is needed" field, so the label is derived from
+difficulty: **`hard` -> `strong_model`; `easy` and `medium` -> `cheap_model`.** This is
+a judgment call, set by `STRONG_DIFFICULTIES` in `evaluation/router_comparison.py`.
+Changing it changes every metric.
+
+### Threshold selection (no evaluation leakage)
+The rule-based router uses two thresholds (`complexity_score`, `word_count`). They are
+**derived from the training split only**: `fit()` searches candidate thresholds for the
+best training accuracy (ties go to the lowest thresholds, so it is deterministic).
+Evaluation rows are never passed to `fit()`, and no router is tuned on evaluation labels
+or features. `tests/test_routers.py` proves that rewriting every evaluation row leaves
+the fitted thresholds and routing behaviour unchanged.
+
+An earlier draft used hand-picked thresholds chosen after viewing the whole dataset,
+including evaluation questions; that leakage has been removed.
+
+### Limitations
+- **Tiny evaluation set:** only 15 questions (5 hard). One question moves accuracy by
+  about 6.7 points, so differences between routers of one or two questions are not
+  statistically meaningful. Do not treat the results as a reliable ranking.
+- **Why rule-based may differ from the learned models:** it has only 2 parameters on
+  two very direct signals (answer length and a hand-built complexity score), so it can
+  suit this small, hand-written dataset well and has little room to overfit. The
+  logistic regression (12 parameters) and neural network (105 parameters) fit many more
+  parameters to only 30 training rows, and the question-type features are noisy. Their
+  predictions are also more conservative (they route fewer questions to the strong
+  model). With this little data, a difference may reflect the particular split rather
+  than a real quality gap.
+
 ## Status
 
 Initial structure only. Routing, API, and evaluation are not implemented yet.
