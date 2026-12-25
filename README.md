@@ -53,6 +53,15 @@ returns a `ModelResponse` (`answer`, `model_name`, `estimated_input_tokens`,
 and `strong_model`. `MockProvider` is deterministic (same prompt + model = same result)
 and makes no network calls. Get one with `models.get_provider("mock")`.
 
+## Question features
+
+`router/features.py` extracts deterministic features: `char_count`, `word_count`,
+`question_mark_count`, `number_count`, `complexity_score` (0-1 heuristic), and a one-hot
+question type (`calculation`, `comparison`, `explanation`, `definition`, `factual`,
+`other`). `FEATURE_NAMES` fixes the order for training and prediction; use
+`extract_vector(question)` to get a list in that order. Empty input raises `ValueError`,
+non-string input raises `TypeError`. No embeddings are used.
+
 ## Status
 
 Initial structure only. Routing, API, and evaluation are not implemented yet.
