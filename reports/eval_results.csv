@@ -1,0 +1,226 @@
+question_id,split,difficulty,routing_method,selected_model,routing_decision,answer,correctness,relevance,completeness,overall_quality,estimated_input_tokens,estimated_output_tokens,estimated_cost,latency_ms,error_status
+Q01,train,easy,cheap_only,cheap_model,cheap_only chose cheap_model,Paris,1.0,1.0,1.0,1.0,8,2,7e-06,166.0,ok
+Q02,train,easy,cheap_only,cheap_model,cheap_only chose cheap_model,Au,1.0,1.0,1.0,1.0,10,1,6.5e-06,158.0,ok
+Q03,train,easy,cheap_only,cheap_model,cheap_only chose cheap_model,366,1.0,1.0,1.0,1.0,10,1,6.5e-06,158.0,ok
+Q04,eval,easy,cheap_only,cheap_model,cheap_only chose cheap_model,William Shakespeare,1.0,1.0,1.0,1.0,9,5,1.2e-05,190.0,ok
+Q05,train,easy,cheap_only,cheap_model,cheap_only chose cheap_model,96,1.0,1.0,1.0,1.0,7,1,5e-06,158.0,ok
+Q06,train,easy,cheap_only,cheap_model,cheap_only chose cheap_model,Jupiter,1.0,1.0,1.0,1.0,12,2,9e-06,166.0,ok
+Q07,eval,easy,cheap_only,cheap_model,cheap_only chose cheap_model,Central Processing Unit,1.0,1.0,1.0,1.0,6,6,1.2e-05,198.0,ok
+Q08,eval,easy,cheap_only,cheap_model,cheap_only chose cheap_model,100 degrees Celsius,1.0,1.0,1.0,1.0,17,5,1.6e-05,190.0,ok
+Q09,train,easy,cheap_only,cheap_model,cheap_only chose cheap_model,went,1.0,1.0,1.0,1.0,10,1,6.5e-06,158.0,ok
+Q10,train,easy,cheap_only,cheap_model,cheap_only chose cheap_model,7,1.0,1.0,1.0,1.0,10,1,6.5e-06,158.0,ok
+Q11,eval,easy,cheap_only,cheap_model,cheap_only chose cheap_model,HyperText Markup Language,1.0,1.0,1.0,1.0,7,7,1.4e-05,206.0,ok
+Q12,train,easy,cheap_only,cheap_model,cheap_only chose cheap_model,9,1.0,1.0,1.0,1.0,8,1,5.5e-06,158.0,ok
+Q13,eval,easy,cheap_only,cheap_model,cheap_only chose cheap_model,Carbon dioxide,1.0,1.0,1.0,1.0,15,4,1.35e-05,182.0,ok
+Q14,train,easy,cheap_only,cheap_model,cheap_only chose cheap_model,Tokyo,1.0,1.0,1.0,1.0,8,2,7e-06,166.0,ok
+Q15,train,easy,cheap_only,cheap_model,cheap_only chose cheap_model,SELECT,1.0,1.0,1.0,1.0,14,2,1e-05,166.0,ok
+Q16,train,medium,cheap_only,cheap_model,cheap_only chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,15,19,3.6e-05,302.0,ok
+Q17,train,medium,cheap_only,cheap_model,cheap_only chose cheap_model,An Application Programming Interface is a defined way for,0.4167,1.0,0.6666,0.6083,10,15,2.75e-05,270.0,ok
+Q18,train,medium,cheap_only,cheap_model,cheap_only chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,16,19,3.65e-05,302.0,ok
+Q19,train,medium,cheap_only,cheap_model,cheap_only chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,13,19,3.5e-05,302.0,ok
+Q20,train,medium,cheap_only,cheap_model,cheap_only chose cheap_model,Rayleigh scattering: shorter blue wavelengths of sunlight are scattered by air molecules much more than longer red wavelengths.,1.0,1.0,0.875,0.9625,10,32,5.3e-05,406.0,ok
+Q21,eval,medium,cheap_only,cheap_model,cheap_only chose cheap_model,A column (or set of columns) that uniquely identifies each row in a table and cannot be NULL.,1.0,1.0,0.75,0.925,12,24,4.2e-05,342.0,ok
+Q22,train,medium,cheap_only,cheap_model,cheap_only chose cheap_model,GET retrieves data and should be safe and idempotent with parameters in the URL; POST,0.5385,1.0,0.75,0.6943,15,22,4.05e-05,326.0,ok
+Q23,train,medium,cheap_only,cheap_model,cheap_only chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,17,19,3.7e-05,302.0,ok
+Q24,eval,medium,cheap_only,cheap_model,cheap_only chose cheap_model,When a model fits noise in the training data so it performs well on training data but poorly on unseen data.,1.0,1.0,0.4583,0.8375,10,27,4.55e-05,366.0,ok
+Q25,eval,medium,cheap_only,cheap_model,cheap_only chose cheap_model,"The tilt of Earth's rotational axis (about 23.5 degrees) as it orbits the Sun, which changes how directly sunlight hits each hemisphere.",1.0,1.0,0.4166,0.825,9,34,5.55e-05,422.0,ok
+Q26,train,medium,cheap_only,cheap_model,cheap_only chose cheap_model,A data structure mapping keys to values via a hash function into buckets; average lookup is O(1).,1.0,1.0,0.9,0.97,19,25,4.7e-05,350.0,ok
+Q27,eval,medium,cheap_only,cheap_model,cheap_only chose cheap_model,TCP is connection-oriented and reliable with ordering and retransmission; UDP is connectionless and faster but gives no delivery guarantee.,1.0,1.0,0.875,0.9625,12,35,5.85e-05,430.0,ok
+Q28,train,medium,cheap_only,cheap_model,cheap_only chose cheap_model,3/8,1.0,1.0,1.0,1.0,12,1,7.5e-06,158.0,ok
+Q29,train,medium,cheap_only,cheap_model,cheap_only chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,14,19,3.55e-05,302.0,ok
+Q30,eval,medium,cheap_only,cheap_model,cheap_only chose cheap_model,"A sustained general rise in prices over time, which reduces the purchasing power of money.",1.0,1.0,0.8334,0.95,9,23,3.9e-05,334.0,ok
+Q31,train,hard,cheap_only,cheap_model,cheap_only chose cheap_model,$1157.63 (1000,0.5,0.45,1.0,0.64,24,4,1.8e-05,182.0,ok
+Q32,train,hard,cheap_only,cheap_model,cheap_only chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,18,19,3.75e-05,302.0,ok
+Q33,eval,hard,cheap_only,cheap_model,cheap_only chose cheap_model,"O(log n), because each comparison halves the",0.6364,1.0,0.4444,0.6515,14,11,2.35e-05,238.0,ok
+Q34,train,hard,cheap_only,cheap_model,cheap_only chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,6,19,3.15e-05,302.0,ok
+Q35,eval,hard,cheap_only,cheap_model,cheap_only chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,20,19,3.85e-05,302.0,ok
+Q36,eval,hard,cheap_only,cheap_model,cheap_only chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,19,19,3.8e-05,302.0,ok
+Q37,train,hard,cheap_only,cheap_model,cheap_only chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0769,0.2333,0.0,0.0851,25,19,4.1e-05,302.0,ok
+Q38,eval,hard,cheap_only,cheap_model,cheap_only chose cheap_model,$0.05,1.0,1.0,1.0,1.0,27,2,1.65e-05,166.0,ok
+Q39,train,hard,cheap_only,cheap_model,cheap_only chose cheap_model,"Atomicity (all or nothing), Consistency (valid state to valid state), Isolation (concurrent transactions do not interfere), Durability (committed data survives failures).",1.0,1.0,1.0,1.0,14,43,7.15e-05,494.0,ok
+Q40,train,hard,cheap_only,cheap_model,cheap_only chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,20,19,3.85e-05,302.0,ok
+Q41,train,hard,cheap_only,cheap_model,cheap_only chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,26,19,4.15e-05,302.0,ok
+Q42,train,hard,cheap_only,cheap_model,cheap_only chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0556,0.2333,0.0,0.0745,28,19,4.25e-05,302.0,ok
+Q43,train,hard,cheap_only,cheap_model,cheap_only chose cheap_model,Normalization reduces redundancy and update anomalies but requires more joins; denormalization duplicates,0.5625,1.0,0.5555,0.6479,19,27,5e-05,366.0,ok
+Q44,train,hard,cheap_only,cheap_model,cheap_only chose cheap_model,"Yes; switching wins with probability 2/3, while staying wins with 1/3.",1.0,1.0,1.0,1.0,26,18,4e-05,294.0,ok
+Q45,eval,hard,cheap_only,cheap_model,cheap_only chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,25,19,4.1e-05,302.0,ok
+Q01,train,easy,strong_only,strong_model,strong_only chose strong_model,Paris,1.0,1.0,1.0,1.0,8,2,0.00014,450.0,ok
+Q02,train,easy,strong_only,strong_model,strong_only chose strong_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,10,19,0.00067,875.0,ok
+Q03,train,easy,strong_only,strong_model,strong_only chose strong_model,366,1.0,1.0,1.0,1.0,10,1,0.00013,425.0,ok
+Q04,eval,easy,strong_only,strong_model,strong_only chose strong_model,William Shakespeare,1.0,1.0,1.0,1.0,9,5,0.00024,525.0,ok
+Q05,train,easy,strong_only,strong_model,strong_only chose strong_model,96,1.0,1.0,1.0,1.0,7,1,0.0001,425.0,ok
+Q06,train,easy,strong_only,strong_model,strong_only chose strong_model,Jupiter,1.0,1.0,1.0,1.0,12,2,0.00018,450.0,ok
+Q07,eval,easy,strong_only,strong_model,strong_only chose strong_model,Central Processing Unit,1.0,1.0,1.0,1.0,6,6,0.00024,550.0,ok
+Q08,eval,easy,strong_only,strong_model,strong_only chose strong_model,100 degrees Celsius,1.0,1.0,1.0,1.0,17,5,0.00032,525.0,ok
+Q09,train,easy,strong_only,strong_model,strong_only chose strong_model,went,1.0,1.0,1.0,1.0,10,1,0.00013,425.0,ok
+Q10,train,easy,strong_only,strong_model,strong_only chose strong_model,7,1.0,1.0,1.0,1.0,10,1,0.00013,425.0,ok
+Q11,eval,easy,strong_only,strong_model,strong_only chose strong_model,HyperText Markup Language,1.0,1.0,1.0,1.0,7,7,0.00028,575.0,ok
+Q12,train,easy,strong_only,strong_model,strong_only chose strong_model,9,1.0,1.0,1.0,1.0,8,1,0.00011,425.0,ok
+Q13,eval,easy,strong_only,strong_model,strong_only chose strong_model,Carbon dioxide,1.0,1.0,1.0,1.0,15,4,0.00027,500.0,ok
+Q14,train,easy,strong_only,strong_model,strong_only chose strong_model,Tokyo,1.0,1.0,1.0,1.0,8,2,0.00014,450.0,ok
+Q15,train,easy,strong_only,strong_model,strong_only chose strong_model,SELECT,1.0,1.0,1.0,1.0,14,2,0.0002,450.0,ok
+Q16,train,medium,strong_only,strong_model,strong_only chose strong_model,Lists are mutable and tuples are immutable; tuples can be used as dictionary keys if their items are hashable.,1.0,1.0,1.0,1.0,15,28,0.00099,1100.0,ok
+Q17,train,medium,strong_only,strong_model,strong_only chose strong_model,"An Application Programming Interface is a defined way for software components to communicate, exposing operations without exposing internals.",1.0,1.0,1.0,1.0,10,36,0.00118,1300.0,ok
+Q18,train,medium,strong_only,strong_model,strong_only chose strong_model,72 km/h (180 / 2.5),1.0,1.0,1.0,1.0,16,5,0.00031,525.0,ok
+Q19,train,medium,strong_only,strong_model,strong_only chose strong_model,Precision is the fraction of predicted positives that are correct (TP/(TP+FP)); recall is the fraction of actual positives that are found (TP/(TP+FN)).,1.0,1.0,0.375,0.8125,13,38,0.00127,1350.0,ok
+Q20,train,medium,strong_only,strong_model,strong_only chose strong_model,Rayleigh scattering: shorter blue wavelengths of sunlight are scattered by air molecules much more than longer red wavelengths.,1.0,1.0,0.875,0.9625,10,32,0.00106,1200.0,ok
+Q21,eval,medium,strong_only,strong_model,strong_only chose strong_model,A column (or set of columns) that uniquely identifies each row in a table and cannot be NULL.,1.0,1.0,0.75,0.925,12,24,0.00084,1000.0,ok
+Q22,train,medium,strong_only,strong_model,strong_only chose strong_model,GET retrieves data and should be safe and idempotent with parameters in the URL; POST sends data in the body to create or change resources and is not idempotent.,1.0,1.0,1.0,1.0,15,41,0.00138,1425.0,ok
+Q23,train,medium,strong_only,strong_model,strong_only chose strong_model,$30,1.0,1.0,1.0,1.0,17,1,0.0002,425.0,ok
+Q24,eval,medium,strong_only,strong_model,strong_only chose strong_model,When a model fits noise in the training data so it performs well on training data but poorly on unseen data.,1.0,1.0,0.4583,0.8375,10,27,0.00091,1075.0,ok
+Q25,eval,medium,strong_only,strong_model,strong_only chose strong_model,"The tilt of Earth's rotational axis (about 23.5 degrees) as it orbits the Sun, which changes how directly sunlight hits each hemisphere.",1.0,1.0,0.4166,0.825,9,34,0.00111,1250.0,ok
+Q26,train,medium,strong_only,strong_model,strong_only chose strong_model,A data structure mapping keys to values via a hash function into buckets; average lookup is O(1).,1.0,1.0,0.9,0.97,19,25,0.00094,1025.0,ok
+Q27,eval,medium,strong_only,strong_model,strong_only chose strong_model,TCP is connection-oriented and reliable with ordering and retransmission; UDP is connectionless and faster but gives no delivery guarantee.,1.0,1.0,0.875,0.9625,12,35,0.00117,1275.0,ok
+Q28,train,medium,strong_only,strong_model,strong_only chose strong_model,3/8,1.0,1.0,1.0,1.0,12,1,0.00015,425.0,ok
+Q29,train,medium,strong_only,strong_model,strong_only chose strong_model,It isolates a project's dependencies and Python packages from other projects and the system installation.,1.0,1.0,0.8334,0.95,14,27,0.00095,1075.0,ok
+Q30,eval,medium,strong_only,strong_model,strong_only chose strong_model,"A sustained general rise in prices over time, which reduces the purchasing power of money.",1.0,1.0,0.8334,0.95,9,23,0.00078,975.0,ok
+Q31,train,hard,strong_only,strong_model,strong_only chose strong_model,$1157.63 (1000 * 1.05^3),1.0,1.0,1.0,1.0,24,6,0.00042,550.0,ok
+Q32,train,hard,strong_only,strong_model,strong_only chose strong_model,"High-bias models underfit and high-variance models overfit; regularization penalizes complexity, reducing variance at the cost of slightly higher bias.",1.0,1.0,0.5,0.85,18,38,0.00132,1350.0,ok
+Q33,eval,hard,strong_only,strong_model,strong_only chose strong_model,"O(log n), because each comparison halves the remaining search space of a sorted array.",1.0,1.0,0.7778,0.9333,14,22,0.0008,950.0,ok
+Q34,train,hard,strong_only,strong_model,strong_only chose strong_model,"A distributed data store cannot simultaneously guarantee Consistency, Availability and Partition tolerance; during a network partition it must trade off consistency against availability.",1.0,1.0,0.85,0.955,6,47,0.00147,1575.0,ok
+Q35,eval,hard,strong_only,strong_model,strong_only chose strong_model,1/6 (6 favorable outcomes out of 36),1.0,1.0,1.0,1.0,20,9,0.00047,625.0,ok
+Q36,eval,hard,strong_only,strong_model,strong_only chose strong_model,"It iteratively updates parameters in the direction of the negative gradient of the loss; the learning rate sets the step size, where too large diverges and too small converges slowly.",1.0,1.0,0.8542,0.9563,19,46,0.00157,1550.0,ok
+Q37,train,hard,strong_only,strong_model,strong_only chose strong_model,A process has its own memory space; threads share the memory of their process. Threads are lighter and communicate easily but need synchronization to avoid race conditions.,1.0,1.0,0.8889,0.9667,25,43,0.00154,1475.0,ok
+Q38,eval,hard,strong_only,strong_model,strong_only chose strong_model,$0.05,1.0,1.0,1.0,1.0,27,2,0.00033,450.0,ok
+Q39,train,hard,strong_only,strong_model,strong_only chose strong_model,"Atomicity (all or nothing), Consistency (valid state to valid state), Isolation (concurrent transactions do not interfere), Durability (committed data survives failures).",1.0,1.0,1.0,1.0,14,43,0.00143,1475.0,ok
+Q40,train,hard,strong_only,strong_model,strong_only chose strong_model,"It uses every sample for both training and validation across folds, giving a more stable, less split-dependent estimate of generalization performance.",1.0,1.0,0.75,0.925,20,38,0.00134,1350.0,ok
+Q41,train,hard,strong_only,strong_model,strong_only chose strong_model,"Average O(n log n); worst case O(n^2), occurring when pivots are consistently the smallest or largest element, e.g. already sorted input with a naive pivot.",1.0,1.0,0.7778,0.9333,26,39,0.00143,1375.0,ok
+Q42,train,hard,strong_only,strong_model,strong_only chose strong_model,"Large models usually answer harder tasks better but cost more and respond slower; small models are cheap and fast but may fail on complex tasks, so routing easy queries to small models saves cost with little quality loss.",1.0,1.0,0.5444,0.8633,28,56,0.00196,1800.0,ok
+Q43,train,hard,strong_only,strong_model,strong_only chose strong_model,"I am not certain, but this appears to concern a different matter entirely.",0.0625,0.2333,0.0,0.0779,19,19,0.00076,875.0,ok
+Q44,train,hard,strong_only,strong_model,strong_only chose strong_model,"Yes; switching wins with probability 2/3, while staying wins with 1/3.",1.0,1.0,1.0,1.0,26,18,0.0008,850.0,ok
+Q45,eval,hard,strong_only,strong_model,strong_only chose strong_model,"Accuracy = (40+45)/100 = 0.85. A confusion matrix tabulates predicted versus actual classes (TP, TN, FP, FN).",1.0,1.0,0.9166,0.975,25,28,0.00109,1100.0,ok
+Q01,train,easy,rule_based,cheap_model,rule_based chose cheap_model,Paris,1.0,1.0,1.0,1.0,8,2,7e-06,166.0,ok
+Q02,train,easy,rule_based,cheap_model,rule_based chose cheap_model,Au,1.0,1.0,1.0,1.0,10,1,6.5e-06,158.0,ok
+Q03,train,easy,rule_based,cheap_model,rule_based chose cheap_model,366,1.0,1.0,1.0,1.0,10,1,6.5e-06,158.0,ok
+Q04,eval,easy,rule_based,cheap_model,rule_based chose cheap_model,William Shakespeare,1.0,1.0,1.0,1.0,9,5,1.2e-05,190.0,ok
+Q05,train,easy,rule_based,cheap_model,rule_based chose cheap_model,96,1.0,1.0,1.0,1.0,7,1,5e-06,158.0,ok
+Q06,train,easy,rule_based,cheap_model,rule_based chose cheap_model,Jupiter,1.0,1.0,1.0,1.0,12,2,9e-06,166.0,ok
+Q07,eval,easy,rule_based,cheap_model,rule_based chose cheap_model,Central Processing Unit,1.0,1.0,1.0,1.0,6,6,1.2e-05,198.0,ok
+Q08,eval,easy,rule_based,cheap_model,rule_based chose cheap_model,100 degrees Celsius,1.0,1.0,1.0,1.0,17,5,1.6e-05,190.0,ok
+Q09,train,easy,rule_based,cheap_model,rule_based chose cheap_model,went,1.0,1.0,1.0,1.0,10,1,6.5e-06,158.0,ok
+Q10,train,easy,rule_based,cheap_model,rule_based chose cheap_model,7,1.0,1.0,1.0,1.0,10,1,6.5e-06,158.0,ok
+Q11,eval,easy,rule_based,cheap_model,rule_based chose cheap_model,HyperText Markup Language,1.0,1.0,1.0,1.0,7,7,1.4e-05,206.0,ok
+Q12,train,easy,rule_based,cheap_model,rule_based chose cheap_model,9,1.0,1.0,1.0,1.0,8,1,5.5e-06,158.0,ok
+Q13,eval,easy,rule_based,cheap_model,rule_based chose cheap_model,Carbon dioxide,1.0,1.0,1.0,1.0,15,4,1.35e-05,182.0,ok
+Q14,train,easy,rule_based,cheap_model,rule_based chose cheap_model,Tokyo,1.0,1.0,1.0,1.0,8,2,7e-06,166.0,ok
+Q15,train,easy,rule_based,cheap_model,rule_based chose cheap_model,SELECT,1.0,1.0,1.0,1.0,14,2,1e-05,166.0,ok
+Q16,train,medium,rule_based,strong_model,rule_based chose strong_model,Lists are mutable and tuples are immutable; tuples can be used as dictionary keys if their items are hashable.,1.0,1.0,1.0,1.0,15,28,0.00099,1100.0,ok
+Q17,train,medium,rule_based,cheap_model,rule_based chose cheap_model,An Application Programming Interface is a defined way for,0.4167,1.0,0.6666,0.6083,10,15,2.75e-05,270.0,ok
+Q18,train,medium,rule_based,cheap_model,rule_based chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,16,19,3.65e-05,302.0,ok
+Q19,train,medium,rule_based,cheap_model,rule_based chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,13,19,3.5e-05,302.0,ok
+Q20,train,medium,rule_based,cheap_model,rule_based chose cheap_model,Rayleigh scattering: shorter blue wavelengths of sunlight are scattered by air molecules much more than longer red wavelengths.,1.0,1.0,0.875,0.9625,10,32,5.3e-05,406.0,ok
+Q21,eval,medium,rule_based,cheap_model,rule_based chose cheap_model,A column (or set of columns) that uniquely identifies each row in a table and cannot be NULL.,1.0,1.0,0.75,0.925,12,24,4.2e-05,342.0,ok
+Q22,train,medium,rule_based,strong_model,rule_based chose strong_model,GET retrieves data and should be safe and idempotent with parameters in the URL; POST sends data in the body to create or change resources and is not idempotent.,1.0,1.0,1.0,1.0,15,41,0.00138,1425.0,ok
+Q23,train,medium,rule_based,cheap_model,rule_based chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,17,19,3.7e-05,302.0,ok
+Q24,eval,medium,rule_based,cheap_model,rule_based chose cheap_model,When a model fits noise in the training data so it performs well on training data but poorly on unseen data.,1.0,1.0,0.4583,0.8375,10,27,4.55e-05,366.0,ok
+Q25,eval,medium,rule_based,cheap_model,rule_based chose cheap_model,"The tilt of Earth's rotational axis (about 23.5 degrees) as it orbits the Sun, which changes how directly sunlight hits each hemisphere.",1.0,1.0,0.4166,0.825,9,34,5.55e-05,422.0,ok
+Q26,train,medium,rule_based,strong_model,rule_based chose strong_model,A data structure mapping keys to values via a hash function into buckets; average lookup is O(1).,1.0,1.0,0.9,0.97,19,25,0.00094,1025.0,ok
+Q27,eval,medium,rule_based,strong_model,rule_based chose strong_model,TCP is connection-oriented and reliable with ordering and retransmission; UDP is connectionless and faster but gives no delivery guarantee.,1.0,1.0,0.875,0.9625,12,35,0.00117,1275.0,ok
+Q28,train,medium,rule_based,cheap_model,rule_based chose cheap_model,3/8,1.0,1.0,1.0,1.0,12,1,7.5e-06,158.0,ok
+Q29,train,medium,rule_based,cheap_model,rule_based chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,14,19,3.55e-05,302.0,ok
+Q30,eval,medium,rule_based,cheap_model,rule_based chose cheap_model,"A sustained general rise in prices over time, which reduces the purchasing power of money.",1.0,1.0,0.8334,0.95,9,23,3.9e-05,334.0,ok
+Q31,train,hard,rule_based,strong_model,rule_based chose strong_model,$1157.63 (1000 * 1.05^3),1.0,1.0,1.0,1.0,24,6,0.00042,550.0,ok
+Q32,train,hard,rule_based,strong_model,rule_based chose strong_model,"High-bias models underfit and high-variance models overfit; regularization penalizes complexity, reducing variance at the cost of slightly higher bias.",1.0,1.0,0.5,0.85,18,38,0.00132,1350.0,ok
+Q33,eval,hard,rule_based,strong_model,rule_based chose strong_model,"O(log n), because each comparison halves the remaining search space of a sorted array.",1.0,1.0,0.7778,0.9333,14,22,0.0008,950.0,ok
+Q34,train,hard,rule_based,cheap_model,rule_based chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,6,19,3.15e-05,302.0,ok
+Q35,eval,hard,rule_based,strong_model,rule_based chose strong_model,1/6 (6 favorable outcomes out of 36),1.0,1.0,1.0,1.0,20,9,0.00047,625.0,ok
+Q36,eval,hard,rule_based,strong_model,rule_based chose strong_model,"It iteratively updates parameters in the direction of the negative gradient of the loss; the learning rate sets the step size, where too large diverges and too small converges slowly.",1.0,1.0,0.8542,0.9563,19,46,0.00157,1550.0,ok
+Q37,train,hard,rule_based,strong_model,rule_based chose strong_model,A process has its own memory space; threads share the memory of their process. Threads are lighter and communicate easily but need synchronization to avoid race conditions.,1.0,1.0,0.8889,0.9667,25,43,0.00154,1475.0,ok
+Q38,eval,hard,rule_based,strong_model,rule_based chose strong_model,$0.05,1.0,1.0,1.0,1.0,27,2,0.00033,450.0,ok
+Q39,train,hard,rule_based,cheap_model,rule_based chose cheap_model,"Atomicity (all or nothing), Consistency (valid state to valid state), Isolation (concurrent transactions do not interfere), Durability (committed data survives failures).",1.0,1.0,1.0,1.0,14,43,7.15e-05,494.0,ok
+Q40,train,hard,rule_based,strong_model,rule_based chose strong_model,"It uses every sample for both training and validation across folds, giving a more stable, less split-dependent estimate of generalization performance.",1.0,1.0,0.75,0.925,20,38,0.00134,1350.0,ok
+Q41,train,hard,rule_based,strong_model,rule_based chose strong_model,"Average O(n log n); worst case O(n^2), occurring when pivots are consistently the smallest or largest element, e.g. already sorted input with a naive pivot.",1.0,1.0,0.7778,0.9333,26,39,0.00143,1375.0,ok
+Q42,train,hard,rule_based,strong_model,rule_based chose strong_model,"Large models usually answer harder tasks better but cost more and respond slower; small models are cheap and fast but may fail on complex tasks, so routing easy queries to small models saves cost with little quality loss.",1.0,1.0,0.5444,0.8633,28,56,0.00196,1800.0,ok
+Q43,train,hard,rule_based,strong_model,rule_based chose strong_model,"I am not certain, but this appears to concern a different matter entirely.",0.0625,0.2333,0.0,0.0779,19,19,0.00076,875.0,ok
+Q44,train,hard,rule_based,strong_model,rule_based chose strong_model,"Yes; switching wins with probability 2/3, while staying wins with 1/3.",1.0,1.0,1.0,1.0,26,18,0.0008,850.0,ok
+Q45,eval,hard,rule_based,strong_model,rule_based chose strong_model,"Accuracy = (40+45)/100 = 0.85. A confusion matrix tabulates predicted versus actual classes (TP, TN, FP, FN).",1.0,1.0,0.9166,0.975,25,28,0.00109,1100.0,ok
+Q01,train,easy,logistic_regression,cheap_model,logistic_regression chose cheap_model,Paris,1.0,1.0,1.0,1.0,8,2,7e-06,166.0,ok
+Q02,train,easy,logistic_regression,cheap_model,logistic_regression chose cheap_model,Au,1.0,1.0,1.0,1.0,10,1,6.5e-06,158.0,ok
+Q03,train,easy,logistic_regression,cheap_model,logistic_regression chose cheap_model,366,1.0,1.0,1.0,1.0,10,1,6.5e-06,158.0,ok
+Q04,eval,easy,logistic_regression,cheap_model,logistic_regression chose cheap_model,William Shakespeare,1.0,1.0,1.0,1.0,9,5,1.2e-05,190.0,ok
+Q05,train,easy,logistic_regression,cheap_model,logistic_regression chose cheap_model,96,1.0,1.0,1.0,1.0,7,1,5e-06,158.0,ok
+Q06,train,easy,logistic_regression,cheap_model,logistic_regression chose cheap_model,Jupiter,1.0,1.0,1.0,1.0,12,2,9e-06,166.0,ok
+Q07,eval,easy,logistic_regression,cheap_model,logistic_regression chose cheap_model,Central Processing Unit,1.0,1.0,1.0,1.0,6,6,1.2e-05,198.0,ok
+Q08,eval,easy,logistic_regression,cheap_model,logistic_regression chose cheap_model,100 degrees Celsius,1.0,1.0,1.0,1.0,17,5,1.6e-05,190.0,ok
+Q09,train,easy,logistic_regression,cheap_model,logistic_regression chose cheap_model,went,1.0,1.0,1.0,1.0,10,1,6.5e-06,158.0,ok
+Q10,train,easy,logistic_regression,cheap_model,logistic_regression chose cheap_model,7,1.0,1.0,1.0,1.0,10,1,6.5e-06,158.0,ok
+Q11,eval,easy,logistic_regression,cheap_model,logistic_regression chose cheap_model,HyperText Markup Language,1.0,1.0,1.0,1.0,7,7,1.4e-05,206.0,ok
+Q12,train,easy,logistic_regression,cheap_model,logistic_regression chose cheap_model,9,1.0,1.0,1.0,1.0,8,1,5.5e-06,158.0,ok
+Q13,eval,easy,logistic_regression,cheap_model,logistic_regression chose cheap_model,Carbon dioxide,1.0,1.0,1.0,1.0,15,4,1.35e-05,182.0,ok
+Q14,train,easy,logistic_regression,cheap_model,logistic_regression chose cheap_model,Tokyo,1.0,1.0,1.0,1.0,8,2,7e-06,166.0,ok
+Q15,train,easy,logistic_regression,cheap_model,logistic_regression chose cheap_model,SELECT,1.0,1.0,1.0,1.0,14,2,1e-05,166.0,ok
+Q16,train,medium,logistic_regression,cheap_model,logistic_regression chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,15,19,3.6e-05,302.0,ok
+Q17,train,medium,logistic_regression,cheap_model,logistic_regression chose cheap_model,An Application Programming Interface is a defined way for,0.4167,1.0,0.6666,0.6083,10,15,2.75e-05,270.0,ok
+Q18,train,medium,logistic_regression,cheap_model,logistic_regression chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,16,19,3.65e-05,302.0,ok
+Q19,train,medium,logistic_regression,cheap_model,logistic_regression chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,13,19,3.5e-05,302.0,ok
+Q20,train,medium,logistic_regression,cheap_model,logistic_regression chose cheap_model,Rayleigh scattering: shorter blue wavelengths of sunlight are scattered by air molecules much more than longer red wavelengths.,1.0,1.0,0.875,0.9625,10,32,5.3e-05,406.0,ok
+Q21,eval,medium,logistic_regression,cheap_model,logistic_regression chose cheap_model,A column (or set of columns) that uniquely identifies each row in a table and cannot be NULL.,1.0,1.0,0.75,0.925,12,24,4.2e-05,342.0,ok
+Q22,train,medium,logistic_regression,cheap_model,logistic_regression chose cheap_model,GET retrieves data and should be safe and idempotent with parameters in the URL; POST,0.5385,1.0,0.75,0.6943,15,22,4.05e-05,326.0,ok
+Q23,train,medium,logistic_regression,cheap_model,logistic_regression chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,17,19,3.7e-05,302.0,ok
+Q24,eval,medium,logistic_regression,cheap_model,logistic_regression chose cheap_model,When a model fits noise in the training data so it performs well on training data but poorly on unseen data.,1.0,1.0,0.4583,0.8375,10,27,4.55e-05,366.0,ok
+Q25,eval,medium,logistic_regression,cheap_model,logistic_regression chose cheap_model,"The tilt of Earth's rotational axis (about 23.5 degrees) as it orbits the Sun, which changes how directly sunlight hits each hemisphere.",1.0,1.0,0.4166,0.825,9,34,5.55e-05,422.0,ok
+Q26,train,medium,logistic_regression,cheap_model,logistic_regression chose cheap_model,A data structure mapping keys to values via a hash function into buckets; average lookup is O(1).,1.0,1.0,0.9,0.97,19,25,4.7e-05,350.0,ok
+Q27,eval,medium,logistic_regression,cheap_model,logistic_regression chose cheap_model,TCP is connection-oriented and reliable with ordering and retransmission; UDP is connectionless and faster but gives no delivery guarantee.,1.0,1.0,0.875,0.9625,12,35,5.85e-05,430.0,ok
+Q28,train,medium,logistic_regression,cheap_model,logistic_regression chose cheap_model,3/8,1.0,1.0,1.0,1.0,12,1,7.5e-06,158.0,ok
+Q29,train,medium,logistic_regression,cheap_model,logistic_regression chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,14,19,3.55e-05,302.0,ok
+Q30,eval,medium,logistic_regression,cheap_model,logistic_regression chose cheap_model,"A sustained general rise in prices over time, which reduces the purchasing power of money.",1.0,1.0,0.8334,0.95,9,23,3.9e-05,334.0,ok
+Q31,train,hard,logistic_regression,strong_model,logistic_regression chose strong_model,$1157.63 (1000 * 1.05^3),1.0,1.0,1.0,1.0,24,6,0.00042,550.0,ok
+Q32,train,hard,logistic_regression,strong_model,logistic_regression chose strong_model,"High-bias models underfit and high-variance models overfit; regularization penalizes complexity, reducing variance at the cost of slightly higher bias.",1.0,1.0,0.5,0.85,18,38,0.00132,1350.0,ok
+Q33,eval,hard,logistic_regression,cheap_model,logistic_regression chose cheap_model,"O(log n), because each comparison halves the",0.6364,1.0,0.4444,0.6515,14,11,2.35e-05,238.0,ok
+Q34,train,hard,logistic_regression,strong_model,logistic_regression chose strong_model,"A distributed data store cannot simultaneously guarantee Consistency, Availability and Partition tolerance; during a network partition it must trade off consistency against availability.",1.0,1.0,0.85,0.955,6,47,0.00147,1575.0,ok
+Q35,eval,hard,logistic_regression,cheap_model,logistic_regression chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,20,19,3.85e-05,302.0,ok
+Q36,eval,hard,logistic_regression,strong_model,logistic_regression chose strong_model,"It iteratively updates parameters in the direction of the negative gradient of the loss; the learning rate sets the step size, where too large diverges and too small converges slowly.",1.0,1.0,0.8542,0.9563,19,46,0.00157,1550.0,ok
+Q37,train,hard,logistic_regression,strong_model,logistic_regression chose strong_model,A process has its own memory space; threads share the memory of their process. Threads are lighter and communicate easily but need synchronization to avoid race conditions.,1.0,1.0,0.8889,0.9667,25,43,0.00154,1475.0,ok
+Q38,eval,hard,logistic_regression,strong_model,logistic_regression chose strong_model,$0.05,1.0,1.0,1.0,1.0,27,2,0.00033,450.0,ok
+Q39,train,hard,logistic_regression,strong_model,logistic_regression chose strong_model,"Atomicity (all or nothing), Consistency (valid state to valid state), Isolation (concurrent transactions do not interfere), Durability (committed data survives failures).",1.0,1.0,1.0,1.0,14,43,0.00143,1475.0,ok
+Q40,train,hard,logistic_regression,strong_model,logistic_regression chose strong_model,"It uses every sample for both training and validation across folds, giving a more stable, less split-dependent estimate of generalization performance.",1.0,1.0,0.75,0.925,20,38,0.00134,1350.0,ok
+Q41,train,hard,logistic_regression,strong_model,logistic_regression chose strong_model,"Average O(n log n); worst case O(n^2), occurring when pivots are consistently the smallest or largest element, e.g. already sorted input with a naive pivot.",1.0,1.0,0.7778,0.9333,26,39,0.00143,1375.0,ok
+Q42,train,hard,logistic_regression,strong_model,logistic_regression chose strong_model,"Large models usually answer harder tasks better but cost more and respond slower; small models are cheap and fast but may fail on complex tasks, so routing easy queries to small models saves cost with little quality loss.",1.0,1.0,0.5444,0.8633,28,56,0.00196,1800.0,ok
+Q43,train,hard,logistic_regression,cheap_model,logistic_regression chose cheap_model,Normalization reduces redundancy and update anomalies but requires more joins; denormalization duplicates,0.5625,1.0,0.5555,0.6479,19,27,5e-05,366.0,ok
+Q44,train,hard,logistic_regression,strong_model,logistic_regression chose strong_model,"Yes; switching wins with probability 2/3, while staying wins with 1/3.",1.0,1.0,1.0,1.0,26,18,0.0008,850.0,ok
+Q45,eval,hard,logistic_regression,strong_model,logistic_regression chose strong_model,"Accuracy = (40+45)/100 = 0.85. A confusion matrix tabulates predicted versus actual classes (TP, TN, FP, FN).",1.0,1.0,0.9166,0.975,25,28,0.00109,1100.0,ok
+Q01,train,easy,neural_network,cheap_model,neural_network chose cheap_model,Paris,1.0,1.0,1.0,1.0,8,2,7e-06,166.0,ok
+Q02,train,easy,neural_network,cheap_model,neural_network chose cheap_model,Au,1.0,1.0,1.0,1.0,10,1,6.5e-06,158.0,ok
+Q03,train,easy,neural_network,cheap_model,neural_network chose cheap_model,366,1.0,1.0,1.0,1.0,10,1,6.5e-06,158.0,ok
+Q04,eval,easy,neural_network,cheap_model,neural_network chose cheap_model,William Shakespeare,1.0,1.0,1.0,1.0,9,5,1.2e-05,190.0,ok
+Q05,train,easy,neural_network,cheap_model,neural_network chose cheap_model,96,1.0,1.0,1.0,1.0,7,1,5e-06,158.0,ok
+Q06,train,easy,neural_network,cheap_model,neural_network chose cheap_model,Jupiter,1.0,1.0,1.0,1.0,12,2,9e-06,166.0,ok
+Q07,eval,easy,neural_network,cheap_model,neural_network chose cheap_model,Central Processing Unit,1.0,1.0,1.0,1.0,6,6,1.2e-05,198.0,ok
+Q08,eval,easy,neural_network,cheap_model,neural_network chose cheap_model,100 degrees Celsius,1.0,1.0,1.0,1.0,17,5,1.6e-05,190.0,ok
+Q09,train,easy,neural_network,cheap_model,neural_network chose cheap_model,went,1.0,1.0,1.0,1.0,10,1,6.5e-06,158.0,ok
+Q10,train,easy,neural_network,cheap_model,neural_network chose cheap_model,7,1.0,1.0,1.0,1.0,10,1,6.5e-06,158.0,ok
+Q11,eval,easy,neural_network,cheap_model,neural_network chose cheap_model,HyperText Markup Language,1.0,1.0,1.0,1.0,7,7,1.4e-05,206.0,ok
+Q12,train,easy,neural_network,cheap_model,neural_network chose cheap_model,9,1.0,1.0,1.0,1.0,8,1,5.5e-06,158.0,ok
+Q13,eval,easy,neural_network,cheap_model,neural_network chose cheap_model,Carbon dioxide,1.0,1.0,1.0,1.0,15,4,1.35e-05,182.0,ok
+Q14,train,easy,neural_network,cheap_model,neural_network chose cheap_model,Tokyo,1.0,1.0,1.0,1.0,8,2,7e-06,166.0,ok
+Q15,train,easy,neural_network,cheap_model,neural_network chose cheap_model,SELECT,1.0,1.0,1.0,1.0,14,2,1e-05,166.0,ok
+Q16,train,medium,neural_network,cheap_model,neural_network chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,15,19,3.6e-05,302.0,ok
+Q17,train,medium,neural_network,cheap_model,neural_network chose cheap_model,An Application Programming Interface is a defined way for,0.4167,1.0,0.6666,0.6083,10,15,2.75e-05,270.0,ok
+Q18,train,medium,neural_network,cheap_model,neural_network chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,16,19,3.65e-05,302.0,ok
+Q19,train,medium,neural_network,cheap_model,neural_network chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,13,19,3.5e-05,302.0,ok
+Q20,train,medium,neural_network,cheap_model,neural_network chose cheap_model,Rayleigh scattering: shorter blue wavelengths of sunlight are scattered by air molecules much more than longer red wavelengths.,1.0,1.0,0.875,0.9625,10,32,5.3e-05,406.0,ok
+Q21,eval,medium,neural_network,cheap_model,neural_network chose cheap_model,A column (or set of columns) that uniquely identifies each row in a table and cannot be NULL.,1.0,1.0,0.75,0.925,12,24,4.2e-05,342.0,ok
+Q22,train,medium,neural_network,cheap_model,neural_network chose cheap_model,GET retrieves data and should be safe and idempotent with parameters in the URL; POST,0.5385,1.0,0.75,0.6943,15,22,4.05e-05,326.0,ok
+Q23,train,medium,neural_network,cheap_model,neural_network chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,17,19,3.7e-05,302.0,ok
+Q24,eval,medium,neural_network,cheap_model,neural_network chose cheap_model,When a model fits noise in the training data so it performs well on training data but poorly on unseen data.,1.0,1.0,0.4583,0.8375,10,27,4.55e-05,366.0,ok
+Q25,eval,medium,neural_network,cheap_model,neural_network chose cheap_model,"The tilt of Earth's rotational axis (about 23.5 degrees) as it orbits the Sun, which changes how directly sunlight hits each hemisphere.",1.0,1.0,0.4166,0.825,9,34,5.55e-05,422.0,ok
+Q26,train,medium,neural_network,cheap_model,neural_network chose cheap_model,A data structure mapping keys to values via a hash function into buckets; average lookup is O(1).,1.0,1.0,0.9,0.97,19,25,4.7e-05,350.0,ok
+Q27,eval,medium,neural_network,cheap_model,neural_network chose cheap_model,TCP is connection-oriented and reliable with ordering and retransmission; UDP is connectionless and faster but gives no delivery guarantee.,1.0,1.0,0.875,0.9625,12,35,5.85e-05,430.0,ok
+Q28,train,medium,neural_network,cheap_model,neural_network chose cheap_model,3/8,1.0,1.0,1.0,1.0,12,1,7.5e-06,158.0,ok
+Q29,train,medium,neural_network,cheap_model,neural_network chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,14,19,3.55e-05,302.0,ok
+Q30,eval,medium,neural_network,cheap_model,neural_network chose cheap_model,"A sustained general rise in prices over time, which reduces the purchasing power of money.",1.0,1.0,0.8334,0.95,9,23,3.9e-05,334.0,ok
+Q31,train,hard,neural_network,strong_model,neural_network chose strong_model,$1157.63 (1000 * 1.05^3),1.0,1.0,1.0,1.0,24,6,0.00042,550.0,ok
+Q32,train,hard,neural_network,strong_model,neural_network chose strong_model,"High-bias models underfit and high-variance models overfit; regularization penalizes complexity, reducing variance at the cost of slightly higher bias.",1.0,1.0,0.5,0.85,18,38,0.00132,1350.0,ok
+Q33,eval,hard,neural_network,cheap_model,neural_network chose cheap_model,"O(log n), because each comparison halves the",0.6364,1.0,0.4444,0.6515,14,11,2.35e-05,238.0,ok
+Q34,train,hard,neural_network,strong_model,neural_network chose strong_model,"A distributed data store cannot simultaneously guarantee Consistency, Availability and Partition tolerance; during a network partition it must trade off consistency against availability.",1.0,1.0,0.85,0.955,6,47,0.00147,1575.0,ok
+Q35,eval,hard,neural_network,cheap_model,neural_network chose cheap_model,"I am not certain, but this appears to concern a different matter entirely.",0.0,0.0,0.0,0.0,20,19,3.85e-05,302.0,ok
+Q36,eval,hard,neural_network,strong_model,neural_network chose strong_model,"It iteratively updates parameters in the direction of the negative gradient of the loss; the learning rate sets the step size, where too large diverges and too small converges slowly.",1.0,1.0,0.8542,0.9563,19,46,0.00157,1550.0,ok
+Q37,train,hard,neural_network,strong_model,neural_network chose strong_model,A process has its own memory space; threads share the memory of their process. Threads are lighter and communicate easily but need synchronization to avoid race conditions.,1.0,1.0,0.8889,0.9667,25,43,0.00154,1475.0,ok
+Q38,eval,hard,neural_network,strong_model,neural_network chose strong_model,$0.05,1.0,1.0,1.0,1.0,27,2,0.00033,450.0,ok
+Q39,train,hard,neural_network,strong_model,neural_network chose strong_model,"Atomicity (all or nothing), Consistency (valid state to valid state), Isolation (concurrent transactions do not interfere), Durability (committed data survives failures).",1.0,1.0,1.0,1.0,14,43,0.00143,1475.0,ok
+Q40,train,hard,neural_network,strong_model,neural_network chose strong_model,"It uses every sample for both training and validation across folds, giving a more stable, less split-dependent estimate of generalization performance.",1.0,1.0,0.75,0.925,20,38,0.00134,1350.0,ok
+Q41,train,hard,neural_network,strong_model,neural_network chose strong_model,"Average O(n log n); worst case O(n^2), occurring when pivots are consistently the smallest or largest element, e.g. already sorted input with a naive pivot.",1.0,1.0,0.7778,0.9333,26,39,0.00143,1375.0,ok
+Q42,train,hard,neural_network,strong_model,neural_network chose strong_model,"Large models usually answer harder tasks better but cost more and respond slower; small models are cheap and fast but may fail on complex tasks, so routing easy queries to small models saves cost with little quality loss.",1.0,1.0,0.5444,0.8633,28,56,0.00196,1800.0,ok
+Q43,train,hard,neural_network,strong_model,neural_network chose strong_model,"I am not certain, but this appears to concern a different matter entirely.",0.0625,0.2333,0.0,0.0779,19,19,0.00076,875.0,ok
+Q44,train,hard,neural_network,strong_model,neural_network chose strong_model,"Yes; switching wins with probability 2/3, while staying wins with 1/3.",1.0,1.0,1.0,1.0,26,18,0.0008,850.0,ok
+Q45,eval,hard,neural_network,strong_model,neural_network chose strong_model,"Accuracy = (40+45)/100 = 0.85. A confusion matrix tabulates predicted versus actual classes (TP, TN, FP, FN).",1.0,1.0,0.9166,0.975,25,28,0.00109,1100.0,ok

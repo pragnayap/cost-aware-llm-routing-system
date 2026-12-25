@@ -129,6 +129,28 @@ score below 1 on completeness (lowest overall for any expected answer: 0.81).
 `generated_answer`, fill the `human_*` scores (0-1), then use
 `evaluation.manual_review.compare_with_automated` to compare with the automatic scores.
 
+## Cost and latency evaluation
+
+`python -m evaluation.runner` sends all 45 questions through five methods
+(`cheap_only`, `strong_only`, `rule_based`, `logistic_regression`, `neural_network`),
+scores each answer, and writes `reports/eval_results.csv` (one row per question and
+method) and `reports/eval_summary.csv` (per-method totals and averages). Mock mode is the
+default; no real provider exists.
+
+- **Simulated answers:** `models/simulated.py` returns answers whose quality depends on the
+  model and difficulty (e.g. cheap model fully correct 95% / 60% / 20% of the time on
+  easy / medium / hard; strong 98% / 95% / 85%), chosen deterministically per question.
+  **These rates are assumptions, not measurements of any real model**, so results describe
+  the simulation and the router pipeline, not real LLM quality or pricing.
+- **Scopes:** each method is summarised over `all` 45 questions and over the 15 `eval`
+  questions. The learned routers trained on the other 30, so `all` is partly in-sample;
+  prefer `eval` for comparisons (and remember it is only 15 questions).
+- **Failures:** a provider error is recorded in `error_status`, counted as zero quality,
+  zero cost and zero latency, and shown in `error_rate`. Latency and cost averages use
+  successful calls only. There is no fallback to another model.
+- The CSV files are deterministic; a test fails if they differ from freshly generated
+  output, so re-run the command after an intentional change.
+
 ## Status
 
 Initial structure only. Routing, API, and evaluation are not implemented yet.
