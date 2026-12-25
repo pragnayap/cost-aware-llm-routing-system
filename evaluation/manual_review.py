@@ -39,15 +39,16 @@ def _parse_score(value: str, column: str, question_id: str) -> Optional[float]:
     return num
 
 
-def load_manual_reviews(path: str = REVIEW_PATH) -> List[Dict]:
+def load_manual_reviews(path: str = REVIEW_PATH, columns: List[str] = COLUMNS,
+                        score_columns: List[str] = HUMAN_COLUMNS) -> List[Dict]:
     with open(path, newline="", encoding="utf-8") as f:
         reader = csv.DictReader(f)
-        if reader.fieldnames != COLUMNS:
+        if reader.fieldnames != columns:
             raise ValueError("unexpected columns: %s" % reader.fieldnames)
         rows = []
         for raw in reader:
             row = dict(raw)
-            for col in HUMAN_COLUMNS:
+            for col in score_columns:
                 row[col] = _parse_score(raw[col], col, raw["question_id"])
             row["required_information"] = [
                 x.strip() for x in raw["required_information"].split(SEPARATOR) if x.strip()

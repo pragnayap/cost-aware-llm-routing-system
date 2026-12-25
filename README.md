@@ -210,6 +210,42 @@ them to your real model prices before trusting cost figures. Latency is measured
 time and token counts come from the API response. Tests block network access and use a fake
 HTTP client.
 
+## Manual quality review
+
+Human review is the final quality check. The automatic scores are a lexical heuristic, not
+ground truth; this workflow shows where they agree or disagree with a person.
+
+`reports/manual_review.csv` is the **blank** 9-question sheet and is never modified.
+
+```bash
+# 1. Write answers to a separate file (mock mode: simulated answers, no network)
+python -m evaluation.review_workflow generate
+
+# optional: real answers. Needs LLM_MODE=anthropic and LLM_API_KEY in .env (see above)
+python -m evaluation.review_workflow generate --real --model cheap_model
+
+# 2. Open reports/manual_review_completed.csv and fill human_correctness,
+#    human_relevance, human_completeness (0 to 1) for each answer; add reviewer and notes.
+#    Auto scores are already in the auto_* columns.
+
+# 3. Compare human and automatic scores
+python -m evaluation.review_workflow compare
+```
+
+- Real API calls happen only with `--real`; without it the command always uses mock mode,
+  even if `.env` selects the real provider. Provider errors are written to the `notes`
+  column. The API key is never printed or written.
+- `generate` refuses to overwrite an existing completed file (it may hold your ratings)
+  unless you pass `--force`.
+- Human overall = 0.5 x correctness + 0.2 x relevance + 0.3 x completeness, the same
+  weights as the automatic overall score.
+- `compare` reports the number of fully rated, partially rated, unrated and answerless rows,
+  per-answer differences, mean absolute error, mean signed difference (auto minus human),
+  and Pearson and Spearman correlation once at least 5 answers are fully rated.
+  Partially rated rows are excluded from the overall comparison.
+- With only a handful of ratings these statistics are noisy. A low error means the scorer
+  agrees with you on these answers, not that either is correct.
+
 ## Status
 
 Initial structure only. Routing, API, and evaluation are not implemented yet.
