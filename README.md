@@ -167,6 +167,49 @@ weights and thresholds. The threshold and weights are judgment calls, and the re
 from the simulated provider, so they are not real model performance. Training times are
 measured at run time and not used for selection.
 
+## Optional real provider (Anthropic)
+
+Mock mode is the default and the only mode used by tests and the evaluation reports.
+A real provider is available behind the same `Provider` interface, but is never called
+unless you explicitly run it.
+
+**1. Create an account and key.** Sign up at https://console.anthropic.com, add a small
+amount of credit, then create a key under *API keys*. Keys are shown once; copy it then.
+
+**2. Set a low spending limit first.** In the Console, open the billing/limits settings
+(*Settings -> Limits*; menu names may change) and set a low monthly spend limit, for
+example $5, before you create any key. Prepaid credit with auto-reload turned off is
+another safe cap. Check usage in the Console after your first calls.
+
+**3. Store the key locally.** Copy `.env.example` to `.env` (already git-ignored) and set:
+
+```
+LLM_MODE=anthropic
+LLM_API_KEY=your-key-here
+```
+
+Optional: `LLM_CHEAP_MODEL`, `LLM_STRONG_MODEL` (defaults `claude-haiku-5-5` and
+`claude-sonnet-5-5`), `LLM_TIMEOUT_SECONDS` (default 30), `LLM_MAX_OUTPUT_TOKENS`
+(default 300). Never commit `.env` or paste the key into code, logs or chat. If
+`LLM_MODE=anthropic` and the key is missing, the app stops with a clear error. The key is
+never printed.
+
+**4. Run one manual check.**
+
+```bash
+python -m models.smoke_test            # makes no call, prints usage
+python -m models.smoke_test --run      # one real request with the cheap model
+python -m models.smoke_test --run --model strong_model --prompt "What is 2 + 2?"
+```
+
+To use the provider in code: `models.provider_from_env()` returns the mock provider unless
+`LLM_MODE=anthropic`.
+
+Notes: `estimated_cost` still uses the placeholder prices in `models/pricing.py`, so update
+them to your real model prices before trusting cost figures. Latency is measured wall-clock
+time and token counts come from the API response. Tests block network access and use a fake
+HTTP client.
+
 ## Status
 
 Initial structure only. Routing, API, and evaluation are not implemented yet.
