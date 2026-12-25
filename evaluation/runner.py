@@ -4,6 +4,7 @@ Mock mode only. Detailed rows go to CSV; per-method summaries go to CSV as well.
 """
 import csv
 import os
+import time
 from typing import Dict, List, Optional, Sequence
 
 from evaluation.dataset import load_validated_dataset
@@ -64,8 +65,11 @@ class FixedModelRouter(Router):
         return 0
 
 
-def build_method_routers(train_rows: List[Dict]) -> Dict[str, Router]:
-    """Create all five methods; learned routers are fit on the training split only."""
+def build_method_routers(train_rows: List[Dict],
+                         timings: Optional[Dict[str, float]] = None) -> Dict[str, Router]:
+    """Create all five methods; learned routers are fit on the training split only.
+
+    If `timings` is given, it is filled with each router's fit time in seconds."""
     X = [extract_features(r["question"]) for r in train_rows]
     y = [label_for(r) for r in train_rows]
     routers = {
@@ -75,8 +79,11 @@ def build_method_routers(train_rows: List[Dict]) -> Dict[str, Router]:
         "logistic_regression": LogisticRegressionRouter(),
         "neural_network": NeuralNetworkRouter(),
     }
-    for router in routers.values():
+    for name, router in routers.items():
+        start = time.perf_counter()
         router.fit(X, y)
+        if timings is not None:
+            timings[name] = time.perf_counter() - start
     return routers
 
 

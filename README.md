@@ -151,6 +151,22 @@ default; no real provider exists.
 - The CSV files are deterministic; a test fails if they differ from freshly generated
   output, so re-run the command after an intentional change.
 
+## Router selection
+
+`python -m evaluation.cost_quality` compares all five methods on the **held-out 15
+questions only** and writes `reports/router_selection_report.md`,
+`reports/cost_quality_curve.svg` and `reports/router_comparison_eval.csv`.
+
+Selection rule (also printed in the report): only the three routers are candidates; a router
+must reach the quality threshold (default 0.85 average overall quality, configurable via
+`build_comparison(quality_threshold=...)`) with no errors; survivors are ranked by
+utility = 0.30 x quality + 0.40 x cost saving + 0.20 x latency saving + 0.10 x simplicity
+(savings relative to `strong_only`, simplicity relative to the most complex router).
+Ties go to the simpler model. The report shows how the choice changes under other
+weights and thresholds. The threshold and weights are judgment calls, and the results come
+from the simulated provider, so they are not real model performance. Training times are
+measured at run time and not used for selection.
+
 ## Status
 
 Initial structure only. Routing, API, and evaluation are not implemented yet.
